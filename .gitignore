@@ -1,0 +1,4 @@
+# Kept on this computer only, see README.md
+local/
+src/*/gemini_takes/
+__pycache__/

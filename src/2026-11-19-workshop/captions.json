@@ -1,0 +1,643 @@
+[
+ [
+  [
+   0.5,
+   1.79,
+   "Good morning, everyone."
+  ],
+  [
+   1.79,
+   8.88,
+   "The title of my talk is Multised database, preliminary results and challenges."
+  ],
+  [
+   8.88,
+   16.64,
+   "I will show what is in the database, what we have found so far, and where we need your help in today's group work."
+  ]
+ ],
+ [
+  [
+   0.5,
+   3.41,
+   "Let me start with the data."
+  ],
+  [
+   3.41,
+   10.07,
+   "Multised brings together marine sediment data from five public archives."
+  ],
+  [
+   10.07,
+   15.46,
+   "These are Vannmiljø, ICES DOME, MUDAB, Mareano and 4Demon."
+  ],
+  [
+   15.91,
+   19.42,
+   "Vannmiljø alone gives almost half of all measurements."
+  ],
+  [
+   19.42,
+   23.28,
+   "Together with ICES DOME, it gives seventy out of every hundred."
+  ],
+  [
+   23.28,
+   31.34,
+   "None of these archives was collected for this study, and together they span fifty years, from 1975 to 2025."
+  ],
+  [
+   31.79,
+   36.91,
+   "We started with almost three hundred and seventy nine thousand harmonised measurements."
+  ],
+  [
+   36.91,
+   45.74,
+   "After quality control, merging the duplicates that appear in more than one archive, and a final cleaning, about one hundred and fifteen thousand remain."
+  ],
+  [
+   46.19,
+   53.66,
+   "Each of these steps has its own database and its own web site, so every number can be traced back through the chain."
+  ],
+  [
+   53.66,
+   56.52,
+   "The work tries to answer two questions."
+  ],
+  [
+   56.52,
+   60.5,
+   "First, what is the natural level of each element in the sediment?"
+  ],
+  [
+   60.95,
+   65.52,
+   "And second, which samples actually sit at that natural level?"
+  ],
+  [
+   65.52,
+   68.82,
+   "In other words, which samples can be called pristine."
+  ],
+  [
+   68.82,
+   72.95,
+   "The summary web site on the right brings the results and the methods together."
+  ],
+  [
+   73.4,
+   76.07,
+   "Think of it as panning for gold."
+  ],
+  [
+   76.07,
+   80.46,
+   "A lot of raw data goes in, and only the clean, trusted part comes out."
+  ]
+ ],
+ [
+  [
+   0.5,
+   5.69,
+   "In April this year, we had a meeting with EFSA, and afterwards we received their documents."
+  ],
+  [
+   5.69,
+   12.02,
+   "In those documents, EFSA lists three indices for telling pristine sediment from polluted sediment."
+  ],
+  [
+   12.02,
+   14.02,
+   "The enrichment factor is the preferred one."
+  ],
+  [
+   14.47,
+   22.07,
+   "It divides the metal by a reference element, one that tracks the fine mud that naturally holds more metal."
+  ],
+  [
+   22.07,
+   27.61,
+   "EFSA does not use aluminium for this, but we do, as you will see on the next slide."
+  ],
+  [
+   27.61,
+   31.51,
+   "It then compares that ratio with the same ratio in the background."
+  ],
+  [
+   31.96,
+   36.31,
+   "A sample with an enrichment factor below one counts as pristine."
+  ],
+  [
+   36.31,
+   44.07,
+   "When there is no enrichment factor, EFSA may use the geo accumulation index or the pollution load index."
+  ],
+  [
+   44.07,
+   52.58,
+   "The geo accumulation index compares one element directly with its background, on a scale where every step doubles the metal."
+  ],
+  [
+   53.03,
+   55.85,
+   "Zero or below means unpolluted."
+  ],
+  [
+   55.85,
+   63.96,
+   "The pollution load index combines several elements into a single score, and a value below one means the site is at baseline."
+  ],
+  [
+   63.96,
+   67.84,
+   "All three indices need the same thing, a background value."
+  ],
+  [
+   68.29,
+   73.62,
+   "EFSA plans to take the ninetieth percentile of natural data as that background."
+  ],
+  [
+   73.62,
+   78.53,
+   "It also asks for field data like ours, to fill gaps and to check results."
+  ],
+  [
+   78.53,
+   84.91,
+   "Classic crustal values, such as Turekian and Wedepohl from 1961, are often used."
+  ],
+  [
+   85.36,
+   89.29,
+   "But EFSA warns that they can distort the real marine background."
+  ],
+  [
+   89.29,
+   91.72,
+   "So the message is simple."
+  ],
+  [
+   91.72,
+   97.11,
+   "Every index is a comparison, and without a fair background, the comparison means nothing."
+  ]
+ ],
+ [
+  [
+   0.5,
+   3.67,
+   "This is how our method judges a single sample."
+  ],
+  [
+   3.67,
+   10.02,
+   "Our background is the median of offshore samples, taken more than ten kilometres from the coast."
+  ],
+  [
+   10.02,
+   15.46,
+   "Please note that this is lower than the ninetieth percentile that EFSA plans to use."
+  ],
+  [
+   15.91,
+   19.14,
+   "So, with our bar, fewer samples pass."
+  ],
+  [
+   19.14,
+   23.44,
+   "The first question is whether the sample was sieved before analysis."
+  ],
+  [
+   23.44,
+   29.01,
+   "If it was, the sieve has already dealt with grain size, because only the fine particles were analysed."
+  ],
+  [
+   29.46,
+   36.26,
+   "The sample is then called pristine when it sits below both concentration checks."
+  ],
+  [
+   36.26,
+   37.75,
+   "We call this the strict rule."
+  ],
+  [
+   37.75,
+   42.88,
+   "If the sample is bulk sediment, we need aluminium to correct for mud."
+  ],
+  [
+   43.33,
+   47.81,
+   "But aluminium only predicts the metal well for copper, zinc and cobalt."
+  ],
+  [
+   47.81,
+   52.95,
+   "For those three, the sample is pristine when its enrichment factor is below one."
+  ],
+  [
+   52.95,
+   56.53,
+   "For everything else, we give no verdict, rather than a false one."
+  ],
+  [
+   56.98,
+   59.19,
+   "Two more choices are worth knowing."
+  ],
+  [
+   59.19,
+   66.73,
+   "Iron is never used as a normaliser, because fish feed contains iron, and it would hide the very signal we are looking for."
+  ],
+  [
+   66.73,
+   72.26,
+   "And the geo accumulation index is shown on the site, but it is never used to decide."
+  ],
+  [
+   72.71,
+   77.24,
+   "It reaches almost every sample, but it ignores the mud effect."
+  ]
+ ],
+ [
+  [
+   0.5,
+   1.72,
+   "So what do we get?"
+  ],
+  [
+   1.72,
+   7.21,
+   "Four of the seven elements get a background and a verdict."
+  ],
+  [
+   7.21,
+   10.34,
+   "These are copper, zinc, cobalt and manganese."
+  ],
+  [
+   10.79,
+   17.61,
+   "Manganese is judged in sieved samples only, because aluminium does not track it in bulk sediment."
+  ],
+  [
+   17.61,
+   25.89,
+   "Molybdenum and selenium have too many values below the quantification limit, and iodine has only fifteen measurements."
+  ],
+  [
+   25.89,
+   31.66,
+   "The chart on the left shows the natural level of each element in offshore bulk sediment."
+  ],
+  [
+   32.11,
+   38.34,
+   "The filled dot is our median, and the open ring is the ninetieth percentile that EFSA would use."
+  ],
+  [
+   38.34,
+   44.31,
+   "For copper, zinc and manganese, the ninetieth percentile is more than twice the median."
+  ],
+  [
+   44.31,
+   48.58,
+   "So the choice of percentile alone can more than double the background."
+  ],
+  [
+   49.03,
+   54.22,
+   "The chart on the right shows the pristine share among the bulk samples we can judge."
+  ],
+  [
+   54.22,
+   58.14,
+   "For each of the three elements, a little under half are pristine."
+  ],
+  [
+   58.14,
+   65.23,
+   "The enrichment factor rule and the strict rule agree almost exactly, so the verdict does not hinge on one threshold."
+  ],
+  [
+   65.68,
+   68.33,
+   "This leads straight to the first group session."
+  ],
+  [
+   68.33,
+   71.3,
+   "Are too many samples called pristine?"
+  ],
+  [
+   71.3,
+   73.62,
+   "Is our offshore reference really clean?"
+  ],
+  [
+   74.07,
+   76.92,
+   "And what do we mean by pristine in the first place?"
+  ]
+ ],
+ [
+  [
+   0.5,
+   2.98,
+   "The biggest challenge is grain size."
+  ],
+  [
+   2.98,
+   10.38,
+   "Fine mud naturally holds several times more metal than sand from the same seabed, with no pollution involved."
+  ],
+  [
+   10.38,
+   14.57,
+   "There are two ways to deal with this, and our data are split between them."
+  ],
+  [
+   15.02,
+   17.41,
+   "On the left are bulk samples."
+  ],
+  [
+   17.41,
+   22.6,
+   "To judge them, we need aluminium, and aluminium was rarely measured."
+  ],
+  [
+   22.6,
+   27.71,
+   "Out of every hundred bulk measurements of copper or zinc, only eleven can be judged."
+  ],
+  [
+   28.16,
+   30.71,
+   "For cobalt, it is sixty three."
+  ],
+  [
+   30.71,
+   35.9,
+   "And it is worst exactly where the fish farm question matters most."
+  ],
+  [
+   35.9,
+   40.55,
+   "Within one kilometre of a farm, none of the bulk samples can be judged."
+  ],
+  [
+   41.0,
+   43.7,
+   "On the right are sieved samples."
+  ],
+  [
+   43.7,
+   48.66,
+   "Here the sieve controls the mud, so every sample can be judged without aluminium."
+  ],
+  [
+   48.66,
+   53.42,
+   "For most elements, a large majority are pristine under the strict rule."
+  ],
+  [
+   53.87,
+   59.16,
+   "But sieving is a national habit. Some countries sieve, and others do not."
+  ],
+  [
+   59.16,
+   66.21,
+   "The sieved reference comes mostly from the North Sea and the Baltic, at around fifty three to fifty four degrees north."
+  ],
+  [
+   66.21,
+   69.34,
+   "Our bulk reference sits at around sixty seven degrees north."
+  ],
+  [
+   69.79,
+   73.85,
+   "So the sieved verdict tells us little about Norwegian waters."
+  ],
+  [
+   73.85,
+   76.66,
+   "This is the topic of the second group session."
+  ],
+  [
+   76.66,
+   78.58,
+   "Should we choose only one of these types?"
+  ],
+  [
+   79.03,
+   82.13,
+   "Or should we group the sieved samples by region?"
+  ]
+ ],
+ [
+  [
+   0.5,
+   3.03,
+   "Three more issues shape the results."
+  ],
+  [
+   3.03,
+   5.2,
+   "The first is the detection limit."
+  ],
+  [
+   5.2,
+   12.86,
+   "More than half of the molybdenum values, and about two thirds of the selenium values, are below what the lab could quantify."
+  ],
+  [
+   13.31,
+   15.96,
+   "These low values are dropped during cleaning."
+  ],
+  [
+   15.96,
+   20.1,
+   "Only the high end is left, so the background would look too high."
+  ],
+  [
+   20.1,
+   23.57,
+   "That is why we publish no number for these two elements."
+  ],
+  [
+   24.02,
+   29.3,
+   "It is like measuring the average height of a class after sending the short kids home."
+  ],
+  [
+   29.3,
+   32.22,
+   "The second issue is the normaliser."
+  ],
+  [
+   32.22,
+   35.99,
+   "Aluminium is measured alongside almost every Mareano sample."
+  ],
+  [
+   36.44,
+   44.48,
+   "But it is measured alongside only two percent of the Vannmiljø data, and Vannmiljø is our largest archive."
+  ],
+  [
+   44.48,
+   49.6,
+   "We also checked lithium and other normalisers, but they add little new ground."
+  ],
+  [
+   49.6,
+   52.11,
+   "Both points feed into the third group session."
+  ],
+  [
+   52.56,
+   55.49,
+   "Should values below the limit be included?"
+  ],
+  [
+   55.49,
+   60.06,
+   "Are there better normalisers, or other statistical approaches?"
+  ],
+  [
+   60.06,
+   61.52,
+   "The third issue is time."
+  ],
+  [
+   61.97,
+   67.49,
+   "Our data cover fifty years, but every sample is compared with one single background."
+  ],
+  [
+   67.49,
+   74.64,
+   "If the natural level has changed since 1975, old and new samples are judged against different truths."
+  ],
+  [
+   74.64,
+   81.06,
+   "That question belongs to the first group session, together with the idea of using deep core layers as a reference."
+  ]
+ ],
+ [
+  [
+   0.5,
+   5.85,
+   "To close, here is how our open questions map onto the four group sessions today."
+  ],
+  [
+   5.85,
+   10.77,
+   "Group one, at twenty past eight, is about pristine and natural background."
+  ],
+  [
+   10.77,
+   13.13,
+   "Is the offshore reference truly clean?"
+  ],
+  [
+   13.58,
+   16.27,
+   "Is one background enough for fifty years?"
+  ],
+  [
+   16.27,
+   21.45,
+   "And can deep core layers give us a local reference from before industry?"
+  ],
+  [
+   21.45,
+   25.17,
+   "Group two, at ten to nine, is about comparability."
+  ],
+  [
+   25.62,
+   27.92,
+   "Bulk, sieved, or both?"
+  ],
+  [
+   27.92,
+   30.54,
+   "Should sieved samples be grouped by region?"
+  ],
+  [
+   30.54,
+   35.99,
+   "And can we fill the gaps on the map? Only copper and zinc have dense enough data for that."
+  ],
+  [
+   36.44,
+   41.02,
+   "Group three, at twenty to ten, is about handling the data."
+  ],
+  [
+   41.02,
+   48.2,
+   "That means values below the limit for selenium and molybdenum, and other normalisers than aluminium."
+  ],
+  [
+   48.2,
+   55.09,
+   "It also means verdicts close to the line, where a probability may be more honest than a plain yes or no."
+  ],
+  [
+   55.54,
+   58.93,
+   "Group four, at ten past ten, is about the output."
+  ],
+  [
+   58.93,
+   65.29,
+   "Should we give one value per element, one per region, or a whole distribution?"
+  ],
+  [
+   65.29,
+   67.09,
+   "How much uncertainty can we give?"
+  ],
+  [
+   67.54,
+   74.02,
+   "And what should happen when no value can be given, as for selenium, molybdenum and iodine today?"
+  ],
+  [
+   74.02,
+   79.87,
+   "Exclude the element, use a conservative default, or flag it for further work?"
+  ],
+  [
+   79.87,
+   83.8,
+   "Each card also shows what we do now, so you have a starting point."
+  ],
+  [
+   84.25,
+   88.77,
+   "Thank you. I look forward to your answers, and I am happy to take questions."
+  ]
+ ]
+]

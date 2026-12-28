@@ -1,0 +1,254 @@
+<!-- 1. Title -->
+<section class="slide title-slide" data-title="Title">
+  <div class="left">
+    <div class="kicker rise">Baseline workshop, day 2</div>
+    <h1 class="rise">Multised<br>database</h1>
+    <p class="lead rise" style="max-width: 880px">Preliminary results and challenges</p>
+    <div class="who rise">
+      <span class="name">Takaya Saito</span>
+      <span class="date">Institute of Marine Research</span>
+      <span class="date">Bergen, 19 November 2026</span>
+    </div>
+    <p class="small muted rise" style="margin-top: 18px; max-width: 860px">Baseline Levels of Trace Elements in Pristine Marine Sediments. Funded by the Norwegian Seafood Research Fund (FHF).</p>
+  </div>
+  <div class="right">
+    <svg viewBox="0 0 860 1080" width="860" height="1080" style="position:absolute; inset:0" aria-hidden="true">
+      <defs>
+        <linearGradient id="gWater" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" style="stop-color:var(--water1)"/><stop offset="1" style="stop-color:var(--water2)"/>
+        </linearGradient>
+        <linearGradient id="gRay" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 210 Q 70 180 140 210 T 280 210 T 420 210 T 560 210 T 700 210 T 860 210 V 1080 H 0 Z" fill="url(#gWater)"/>
+      <path d="M120 215 L 60 800 L 220 800 L 200 215 Z" fill="url(#gRay)" opacity=".5"/>
+      <path d="M420 215 L 380 760 L 520 760 L 480 215 Z" fill="url(#gRay)" opacity=".4"/>
+      <path d="M680 215 L 640 700 L 770 700 L 740 215 Z" fill="url(#gRay)" opacity=".35"/>
+      <g transform="translate(540 150)">
+        <ellipse cx="120" cy="60" rx="130" ry="26" fill="none" stroke="var(--text)" stroke-width="6" opacity=".75"/>
+        <path d="M-6 66 L 20 300 M 60 84 L 70 320 M 180 84 L 170 320 M 246 66 L 220 300 M 20 300 Q 120 340 220 300" fill="none" stroke="var(--text)" stroke-width="2.5" opacity=".4" stroke-dasharray="6 7"/>
+        <path d="M80 190 q 18 -14 36 0 q -18 14 -36 0 Z M116 190 l 12 -9 v 18 Z" fill="var(--text)" opacity=".35"/>
+        <path d="M120 240 q 18 -14 36 0 q -18 14 -36 0 Z M156 240 l 12 -9 v 18 Z" fill="var(--text)" opacity=".35"/>
+      </g>
+      <g fill="var(--accent2)" opacity=".8">
+        <path d="M160 470 q 40 -30 80 0 q -40 30 -80 0 Z M240 470 l 26 -18 v 36 Z"/>
+        <path d="M240 560 q 26 -20 52 0 q -26 20 -52 0 Z M292 560 l 18 -12 v 24 Z" opacity=".7"/>
+      </g>
+      <path d="M0 820 C 140 790 260 800 380 815 S 640 845 860 800 V 1080 H 0 Z" fill="var(--sed1)"/>
+      <path d="M0 890 C 180 870 300 900 460 905 S 720 880 860 900 V 1080 H 0 Z" fill="var(--sed2)"/>
+      <path d="M0 980 C 200 960 360 990 520 985 S 760 970 860 990 V 1080 H 0 Z" fill="var(--sed3)"/>
+      <g id="titleParticles"></g>
+      <g font-family="Inter, sans-serif" font-weight="800" text-anchor="middle">
+        <g transform="translate(120 700)"><circle r="44" fill="var(--surface)" stroke="var(--accent)" stroke-width="4"/><text y="13" font-size="36" fill="var(--accent)">Cu</text></g>
+        <g transform="translate(330 660)"><circle r="40" fill="var(--surface)" stroke="var(--accent)" stroke-width="4"/><text y="12" font-size="34" fill="var(--accent)">Zn</text></g>
+        <g transform="translate(470 745)"><circle r="34" fill="var(--surface)" stroke="var(--accent2)" stroke-width="4"/><text y="11" font-size="30" fill="var(--accent2)">Co</text></g>
+        <g transform="translate(250 760)"><circle r="34" fill="var(--surface)" stroke="var(--accent2)" stroke-width="4"/><text y="11" font-size="30" fill="var(--accent2)">Mn</text></g>
+        <g transform="translate(640 680)"><circle r="32" fill="var(--surface)" stroke="var(--muted)" stroke-width="4"/><text y="10" font-size="28" fill="var(--muted)">Mo</text></g>
+        <g transform="translate(760 760)"><circle r="30" fill="var(--surface)" stroke="var(--muted)" stroke-width="4"/><text y="10" font-size="26" fill="var(--muted)">Se</text></g>
+        <g transform="translate(560 600)"><circle r="26" fill="var(--surface)" stroke="var(--muted)" stroke-width="4"/><text y="9" font-size="26" fill="var(--muted)">I</text></g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- 2. The database -->
+<section class="slide" data-title="Five archives, one database">
+  <div class="kicker">The database</div>
+  <h2>Five archives, one database</h2>
+  <div class="row fill" style="gap: 48px">
+    <div class="col" style="flex: 1.5; gap: 24px">
+      <div class="row rise" style="gap: 14px; flex-wrap: wrap">
+        <span class="srcpill sm"><i style="background:var(--s2)"></i>Vannmiljø <em>46%</em></span>
+        <span class="srcpill sm"><i style="background:var(--s3)"></i>ICES-DOME <em>24%</em></span>
+        <span class="srcpill sm"><i style="background:var(--s4)"></i>MUDAB <em>16%</em></span>
+        <span class="srcpill sm"><i style="background:var(--s1)"></i>Mareano <em>12%</em></span>
+        <span class="srcpill sm"><i style="background:var(--s5)"></i>4Demon <em>2%</em></span>
+      </div>
+      <div class="funnel compact" data-c="funnel"></div>
+      <p class="small muted rise steplegend"><span class="stepicons"><span class="ico" data-icon="database"></span><span class="ico" data-icon="globe"></span></span>Every step has its own database and web site. The archives span 1975 to 2025.</p>
+    </div>
+    <div class="col" style="flex: 1; gap: 24px">
+      <div class="card rise" style="padding: 26px 32px">
+        <p class="small muted" style="font-weight:700; letter-spacing:.1em; text-transform:uppercase; margin-bottom: 10px">Two questions</p>
+        <p class="big"><b>1.</b> What is the natural level of each element?</p>
+        <p class="big" style="margin-top: 8px"><b>2.</b> Which samples sit at that level?</p>
+      </div>
+      <div class="browser rise">
+        <div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span>
+          <span class="url"><span class="ico" data-icon="globe"></span>seafood-hazards.github.io/multised-summary</span></div>
+        <img src="assets/site-home.png" alt="Screenshot of the multised summary home page" style="height: 330px; object-fit: cover; object-position: top">
+      </div>
+    </div>
+  </div>
+  <div class="plain rise"><span class="ico" data-icon="bulb"></span><span class="label">In plain words</span><span>Like panning for gold. A lot of raw data goes in, and only the clean, trusted part comes out.</span></div>
+</section>
+
+<!-- 3. EFSA's three indices -->
+<section class="slide" data-title="Three indices">
+  <div class="kicker">What EFSA asks for</div>
+  <h2>Three ways to tell pristine from polluted</h2>
+  <div class="row" style="gap: 28px; align-items: stretch">
+    <div class="card idx rise" style="border: 3px solid var(--accent)">
+      <div class="idx-head"><span class="abbr accent">EF</span><span class="chip">Preferred</span></div>
+      <span class="full">Enrichment factor</span>
+      <div class="eq mini" style="margin: 6px 0 0">
+        <span class="frac"><span>(Metal / Ref)<sub>sample</sub></span><span>(Metal / Ref)<sub>background</sub></span></span>
+      </div>
+      <p class="small muted" style="font-size: 22px; line-height: 1.3">Ref is a reference element for mud. EFSA does not use aluminium. <b style="color: var(--accent)">We do.</b></p>
+      <p class="rule"><span class="ico good" data-icon="check"></span>Pristine when below 1</p>
+    </div>
+    <div class="card idx rise">
+      <div class="idx-head"><span class="abbr">I<sub style="font-size: .45em">geo</sub></span><span class="chip grey">If no EF</span></div>
+      <span class="full">Geo-accumulation index</span>
+      <div class="eq mini">
+        <span>log<sub style="font-family: inherit; font-size: .55em; color: inherit">2</sub></span><span class="paren">(</span>
+        <span class="frac"><span>C</span><span>1.5 × B</span></span><span class="paren">)</span>
+      </div>
+      <p class="rule"><span class="ico good" data-icon="check"></span>Unpolluted at 0 or below</p>
+    </div>
+    <div class="card idx rise">
+      <div class="idx-head"><span class="abbr">PLI</span><span class="chip grey">If no EF</span></div>
+      <span class="full">Pollution load index</span>
+      <div class="eq mini">
+        <span class="paren">(</span><span>CF<sub>1</sub> × … × CF<sub>n</sub></span><span class="paren">)</span><sup style="font-size: .5em; align-self: flex-start; margin: 0 0 0 -14px">1/n</sup>
+      </div>
+      <p class="rule"><span class="ico good" data-icon="check"></span>Baseline when below 1</p>
+    </div>
+  </div>
+  <div class="row" style="gap: 28px; margin-top: 24px; margin-bottom: 24px">
+    <div class="card rise" style="flex: 1.15; display: flex; align-items: center; gap: 30px; background: var(--accent); color: var(--on-accent); border: none">
+      <span style="font-size: 96px; font-weight: 800; letter-spacing: -.03em; line-height: 1">P90</span>
+      <p style="color: var(--on-accent); font-size: 29px; line-height: 1.25">Every index needs a background. EFSA takes the <b>90th percentile</b> of natural data, and asks for field data to fill gaps and check results.</p>
+    </div>
+    <div class="card rise" style="flex: 1; display: flex; gap: 26px; align-items: center">
+      <span class="iconbox warn"><span class="ico" data-icon="book"></span></span>
+      <p style="font-size: 26px">Crustal values, such as <b style="color:var(--text)">Turekian and Wedepohl (1961)</b>, are often used. They can distort the marine background.</p>
+    </div>
+  </div>
+  <div class="plain rise"><span class="ico" data-icon="bulb"></span><span class="label">In plain words</span><span>Every index is a comparison. Without a fair background, the comparison means nothing.</span></div>
+</section>
+
+<!-- 4. Our verdict -->
+<section class="slide" data-title="Our approach">
+  <div class="kicker">Our approach</div>
+  <h2>How one sample gets its verdict</h2>
+  <div class="chart rise" data-c="flow" style="height: 470px"></div>
+  <div class="row" style="margin-top: auto; gap: 26px">
+    <div class="card flow-note rise" style="flex: 1.2; padding: 22px 28px; border: 3px solid var(--accent)"><span class="ico accent" data-icon="pin"></span><span><b>Background is the offshore median.</b> <span class="muted">Samples more than 10 km from the coast. Lower than EFSA's P90, so fewer samples pass.</span></span></div>
+    <div class="card flow-note rise" style="flex: 1; padding: 22px 28px"><span class="ico warn" data-icon="fish"></span><span><b>Iron is never used.</b> <span class="muted">Fish feed contains iron, so it would hide the signal.</span></span></div>
+    <div class="card flow-note rise" style="flex: 1; padding: 22px 28px"><span class="ico accent" data-icon="eye"></span><span><b>Igeo is shown, not used.</b> <span class="muted">It reaches 97% of samples but ignores mud.</span></span></div>
+  </div>
+</section>
+
+<!-- 5. Results -->
+<section class="slide" data-title="Preliminary results">
+  <div class="kicker">Preliminary results</div>
+  <h2>Four of seven elements get a verdict</h2>
+  <div class="tiles compact rise" data-c="tiles"></div>
+  <div class="row fill" style="gap: 32px; margin: 24px 0 24px">
+    <div class="card rise" style="flex: 1.15; display: flex; flex-direction: column; padding: 22px 30px">
+      <h3 style="font-size: 28px; margin: 0">Natural level, our median and EFSA's P90</h3>
+      <p class="small" style="font-size: 21px">Offshore bulk sediment, mg/kg dry weight, log scale</p>
+      <div id="mMedP90" class="chart" style="flex: 1; min-height: 0"></div>
+    </div>
+    <div class="card rise" style="flex: 1; display: flex; flex-direction: column; padding: 22px 30px">
+      <h3 style="font-size: 28px; margin: 0">Pristine share of judged bulk samples</h3>
+      <p class="small" style="font-size: 21px">EF rule versus strict rule</p>
+      <div class="chart" data-c="chartShare" style="flex: 1; min-height: 0"></div>
+    </div>
+  </div>
+  <div class="plain gw rise"><span class="gwtag">Group work 1</span><span>Are too many samples called pristine? What is "pristine"?</span></div>
+</section>
+
+<!-- 6. Bulk and sieved -->
+<section class="slide" data-title="Bulk and sieved">
+  <div class="kicker">Comparability</div>
+  <h2>Bulk and sieved samples tell different stories</h2>
+  <div class="row fill" style="gap: 32px; margin-bottom: 24px">
+    <div class="card rise" style="flex: 1.1; display: flex; flex-direction: column; gap: 18px">
+      <div class="row" style="justify-content: space-between; align-items: center"><h3 style="margin: 0">Bulk sediment</h3><span class="chip">Needs aluminium</span></div>
+      <p style="font-size: 26px">Out of every 100 bulk measurements</p>
+      <div class="row wcompact" style="gap: 40px; justify-content: center" data-c="waffles"></div>
+      <div class="row" style="gap: 26px; justify-content: center">
+        <span class="key"><i style="background: var(--good)"></i>Pristine</span>
+        <span class="key"><i style="background: var(--warn)"></i>Above background</span>
+        <span class="key"><i style="background: var(--neutral)"></i>Cannot be judged</span>
+      </div>
+      <div class="flow-note" style="margin-top: auto; background: var(--bad-soft); border-radius: 16px; padding: 16px 22px"><span class="ico bad" data-icon="fish"></span><span>Within 1 km of a fish farm, <b>none</b> can be judged. Aluminium is missing where it matters most.</span></div>
+    </div>
+    <div class="card rise" style="flex: 1; display: flex; flex-direction: column; gap: 14px">
+      <div class="row" style="justify-content: space-between; align-items: center"><h3 style="margin: 0">Sieved sediment</h3><span class="chip teal">Sieve controls mud</span></div>
+      <p style="font-size: 26px"><b class="good" style="font-size: 40px">100%</b> can be judged. Pristine under the strict rule</p>
+      <div class="chart" data-c="chartSieved" style="flex: 1; min-height: 0"></div>
+      <div class="flow-note" style="background: var(--warn-soft); border-radius: 16px; padding: 16px 22px"><span class="ico warn" data-icon="globe"></span><span>Reference sea differs. Sieved near <b>53 to 54°N</b> (North Sea, Baltic), bulk near <b>67°N</b>.</span></div>
+    </div>
+  </div>
+  <div class="plain gw rise"><span class="gwtag">Group work 2</span><span>Should we choose only one of these? Group sieved samples by region?</span></div>
+</section>
+
+<!-- 7. Handling the data -->
+<section class="slide" data-title="Handling the data">
+  <div class="kicker">Handling the data</div>
+  <h2>Limits, normalisers and fifty years</h2>
+  <div class="row fill" style="gap: 28px; margin-bottom: 24px">
+    <div class="card hcol rise">
+      <h3><span class="ico bad" data-icon="down"></span>Below the limit</h3>
+      <p>Share of values the lab could not quantify</p>
+      <div id="mLOQ" class="chart" style="flex: 1; min-height: 0"></div>
+      <p class="hnote">Dropping them makes the background look too high, so <b>no number</b> for Mo and Se.</p>
+      <span class="gwtag">Group work 3</span>
+    </div>
+    <div class="card hcol rise">
+      <h3><span class="ico accent" data-icon="flask"></span>Aluminium is often missing</h3>
+      <p>Share of measurements with aluminium alongside</p>
+      <div id="mAlSrc" class="chart" style="flex: 1; min-height: 0"></div>
+      <p class="hnote">Lithium and other normalisers were checked. They add little.</p>
+      <span class="gwtag">Group work 3</span>
+    </div>
+    <div class="card hcol rise">
+      <h3><span class="ico warn" data-icon="clock"></span>Fifty years, one background</h3>
+      <p>Years covered by each archive</p>
+      <div id="mYears" class="chart" style="flex: 1; min-height: 0"></div>
+      <p class="hnote">Was the background the same in 1975 as today?</p>
+      <span class="gwtag">Group work 1</span>
+    </div>
+  </div>
+  <div class="plain rise"><span class="ico" data-icon="bulb"></span><span class="label">In plain words</span><span>Like measuring the average height of a class after sending the short kids home.</span></div>
+</section>
+
+<!-- 8. Questions for today -->
+<section class="slide" data-title="Questions for today">
+  <div class="kicker">Questions for today</div>
+  <h2>What we need from the four groups</h2>
+  <div class="gwgrid fill">
+    <div class="card gwcard rise">
+      <span class="when">8:20 &nbsp;Group work 1</span>
+      <h3>Pristine and natural background</h3>
+      <ul><li>Is the offshore reference truly clean?</li><li>One background for fifty years?</li><li>Deep core layers as a local reference?</li></ul>
+      <p class="now"><span class="ico" data-icon="pin"></span><span><b>Now</b> &nbsp;offshore median, all years pooled</span></p>
+    </div>
+    <div class="card gwcard rise">
+      <span class="when">8:50 &nbsp;Group work 2</span>
+      <h3>Comparability of the data</h3>
+      <ul><li>Bulk, sieved, or both?</li><li>Group sieved samples by region?</li><li>Fill the map gaps? Only copper and zinc are dense enough.</li></ul>
+      <p class="now"><span class="ico" data-icon="pin"></span><span><b>Now</b> &nbsp;both kept, judged by different rules</span></p>
+    </div>
+    <div class="card gwcard rise">
+      <span class="when">9:40 &nbsp;Group work 3</span>
+      <h3>Handling the data</h3>
+      <ul><li>Use values below the limit for Se and Mo?</li><li>Other normalisers than aluminium?</li><li>A probability instead of yes or no near the line?</li></ul>
+      <p class="now"><span class="ico" data-icon="pin"></span><span><b>Now</b> &nbsp;values below the limit dropped, aluminium only</span></p>
+    </div>
+    <div class="card gwcard rise">
+      <span class="when">10:10 &nbsp;Group work 4</span>
+      <h3>Output expectations</h3>
+      <ul><li>One value per element, per region, or a distribution?</li><li>How much uncertainty can we give?</li><li>No value for Se, Mo and I. Exclude, default or flag?</li></ul>
+      <p class="now"><span class="ico" data-icon="pin"></span><span><b>Now</b> &nbsp;one offshore median per element</span></p>
+    </div>
+  </div>
+  <div class="row rise" style="margin-top: 30px; align-items: center; justify-content: space-between">
+    <p style="font-size: 72px; font-weight: 800; letter-spacing: -.03em">Thank you</p>
+    <p class="lead" style="display: inline-flex; gap: 16px; align-items: center"><span class="ico accent" data-icon="globe"></span>seafood-hazards.github.io/multised-summary</p>
+  </div>
+</section>
