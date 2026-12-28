@@ -10,7 +10,9 @@ Slides from talks about the Multised database, published with GitHub Pages at
 | `2026-08-18-status/` | Multised status update, 18 August 2026. |
 
 Each talk is a single self-contained HTML deck. The workshop talk has its narration in
-`assets/audio/`, an AI-generated voice (Google Gemini TTS).
+`assets/audio/`, an AI-generated voice (Google Gemini TTS). It is also available as a
+[video](https://github.com/seafood-hazards/multised-talks/releases/download/2026-11-19-workshop/multised_workshop_20261119.mp4) (MP4, 28 MB) with
+[captions](https://github.com/seafood-hazards/multised-talks/releases/download/2026-11-19-workshop/multised_workshop_20261119.srt) (SRT).
 
 ## Changing a talk
 
@@ -29,7 +31,8 @@ cd src/2026-11-19-workshop
 # After changing the slides, extra.css, charts_extra.js or engine.js
 python build.py
 
-# After changing narration.json, record the changed sentences, then build again
+# After changing narration.json, first restore the saved takes (see "Large files" below),
+# then record the changed sentences and build again
 GEMINI_API_KEY=... python narrate_gemini.py WORK
 python build.py
 
@@ -40,14 +43,47 @@ python make_video.py WORK
 
 Commit and push, and Pages updates the site within a minute or two.
 
-## Files that are not in git
+## Large files
 
-These are kept on the working computer only. `.gitignore` leaves them out.
+Videos and raw recordings are not in git. They are attached to a
+[release](https://github.com/seafood-hazards/multised-talks/releases), one per talk, tagged with the name of the talk's
+folder. The small MP3 files stay in git because the web page plays them.
+
+Release [`2026-11-19-workshop`](https://github.com/seafood-hazards/multised-talks/releases/tag/2026-11-19-workshop):
+
+| File | What it is | Where it belongs |
+| --- | --- | --- |
+| `gemini_takes.zip` | Saved Gemini voice takes, 45 WAV files with a JSON note each, 25 MB. Needed only to change the narration or rebuild the video. | `src/2026-11-19-workshop/gemini_takes/` |
+| `multised_workshop_20261119.mp4` | The workshop talk as a video, 28 MB. | `local/video/` |
+| `multised_workshop_20261119.srt` | Captions for the video. | `local/video/` |
+
+To restore the voice takes on a new computer, run this from the top folder of the repository:
+
+```bash
+gh release download 2026-11-19-workshop -p gemini_takes.zip -D /tmp
+unzip /tmp/gemini_takes.zip -d src/2026-11-19-workshop
+```
+
+Without them, `narrate_gemini.py` asks Gemini for all 45 again. That costs about 0.14 US dollars
+and 45 of the 100 requests allowed each day, and the voice will sound a little different.
+
+After changing the narration or the video, update the release, also from the top folder:
+
+```bash
+rm -f /tmp/gemini_takes.zip
+(cd src/2026-11-19-workshop && zip -r /tmp/gemini_takes.zip gemini_takes)
+gh release upload 2026-11-19-workshop --clobber /tmp/gemini_takes.zip local/video/multised_workshop_20261119.*
+```
+
+The repository is public, so release files are public too. Do not attach anything from
+`local/inputs/`.
+
+## Files kept on the working computer only
+
+These are not in git or in a release. `.gitignore` leaves them out.
 
 | Path | What it is | How to get it back |
 | --- | --- | --- |
-| `src/2026-11-19-workshop/gemini_takes/` | Saved Gemini voice takes, 45 WAV files with a JSON note each, about 29 MB. Needed only to change the narration. | If they are lost, `narrate_gemini.py` asks Gemini for all 45 again. That costs about 0.14 US dollars and 45 of the 100 requests allowed each day, and the voice will sound a little different. |
-| `local/video/` | The workshop talk as an MP4 video (28 MB) with an SRT caption file. | Rebuild with `make_video.py`, see above. |
 | `local/inputs/ReplyFHF_TypeData_v1_20260427.docx` | EFSA's note on data extraction for trace elements in marine sediment, received in April 2026. | Ask EFSA or the project team. Not ours to publish. |
 | `local/inputs/Elements Workshop Agenda.pdf` | Agenda of the Bergen workshop, 18 and 19 November 2026. | From the workshop organisers at the Institute of Marine Research. |
 | `local/inputs/Elements in sediments workshop Day 2 questions.pptx` | Questions for day 2 of the workshop. | From the workshop organisers at the Institute of Marine Research. |
